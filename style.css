@@ -1,0 +1,24 @@
+body{
+    padding: 5rem;
+    margin-left: 20rem;
+}
+h1{
+    margin-left: 14rem;
+}
+
+#generate-btn{
+    background-color: #4CAF50;
+    color: white;
+    margin-left: 17rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#color-display {
+    width: 600px;
+    height: 200px;
+    margin: 20px;
+    border: 1px solid black;
+}
